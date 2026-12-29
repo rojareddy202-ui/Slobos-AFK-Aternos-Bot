@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "unstablesmpthebest.aternos.me:11059",
+    "port": 11059,
     "version": "",
     "try-creative": false
   },
